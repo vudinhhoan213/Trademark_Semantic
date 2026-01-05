@@ -1,0 +1,219 @@
+﻿Class,Subheading
+1,"Chemicals used in industry, science and photography, as well as in agriculture, horticulture and forestry"
+1,"unprocessed artificial resins, unprocessed plastics"
+1,fire extinguishing and fire prevention compositions
+1,tempering and soldering preparations
+1,substances for tanning animal skins and hides
+1,adhesives for use in industry
+1,putties and other paste fillers
+1,"compost, manures, fertilizers"
+1,biological preparations for use in industry and science.
+2,"Paints, varnishes, lacquers"
+2,preservatives against rust and against deterioration of wood
+2,"colorants, dyes"
+2,"inks for printing, marking and engraving"
+2,raw natural resins
+2,"metals in foil and powder form for use in painting, decorating, printing and art."
+3,Non-medicated cosmetics and toiletry preparations
+3,non-medicated dentifrices
+3,"perfumery, essential oils"
+3,bleaching preparations and other substances for laundry use
+3,"cleaning, polishing, scouring and abrasive preparations."
+4,"Industrial oils and greases, wax"
+4,lubricants
+4,"dust absorbing, wetting and binding compositions"
+4,fuels and illuminants
+4,candles and wicks for lighting.
+5,"Pharmaceuticals, medical and veterinary preparations"
+5,sanitary preparations for medical purposes
+5,"dietetic food and substances adapted for medical or veterinary use, food for babies"
+5,dietary supplements for human beings and animals
+5,"plasters, materials for dressings"
+5,"material for stopping teeth, dental wax"
+5,disinfectants
+5,preparations for destroying vermin
+5,"fungicides, herbicides."
+6,"Common metals and their alloys, ores"
+6,metal materials for building and construction
+6,transportable buildings of metal
+6,non-electric cables and wires of common metal
+6,small items of metal hardware
+6,metal containers for storage or transport
+6,safes.
+7,"Machines, machine tools, power-operated tools"
+7,"motors and engines, except for land vehicles"
+7,"machine coupling and transmission components, except for land vehicles"
+7,"agricultural implements, other than hand-operated hand tools"
+7,incubators for eggs
+7,automatic vending machines.
+8,"Hand tools and implements, hand-operated"
+8,cutlery
+8,"side arms, except firearms"
+8,razors.
+9,"Scientific, research, navigation, surveying, photographic, cinematographic, audiovisual, optical, weighing, measuring, signalling, detecting, testing, inspecting, life-saving and teaching apparatus and instruments"
+9,"apparatus and instruments for conducting, switching, transforming, accumulating, regulating or controlling the distribution or use of electricity"
+9,"apparatus and instruments for recording, transmitting, reproducing or processing sound, images or data"
+9,"recorded and downloadable media, computer software, blank digital or analogue recording and storage media"
+9,mechanisms for coin-operated apparatus
+9,"cash registers, calculating devices"
+9,computers and computer peripheral devices
+9,"diving suits, divers’ masks, ear plugs for divers, nose clips for divers and swimmers, gloves for divers, breathing apparatus for underwater swimming"
+9,fire-extinguishing apparatus.
+10,"Surgical, medical, dental and veterinary apparatus and instruments"
+10,"artificial limbs, eyes and teeth"
+10,orthopaedic articles
+10,suture materials
+10,therapeutic and assistive devices adapted for persons with disabilities
+10,massage apparatus
+10,"apparatus, devices and articles for nursing infants"
+10,"sexual activity apparatus, devices and articles."
+11,"Apparatus and installations for lighting, heating, cooling, steam generating, cooking, drying, ventilating, water supply and sanitary purposes."
+12,Vehicles
+12,"apparatus for locomotion by land, air or water."
+13,Firearms
+13,ammunition and projectiles
+13,explosives
+13,fireworks.
+14,Precious metals and their alloys
+14,"jewellery, precious and semi-precious stones"
+14,horological and chronometric instruments.
+15,Musical instruments.
+16,Paper and cardboard
+16,printed matter
+16,bookbinding material
+16,photographs
+16,"stationery and office requisites, except furniture"
+16,adhesives for stationery or household purposes
+16,drawing materials and materials for artists
+16,paintbrushes
+16,instructional and teaching materials
+16,"plastic sheets, films and bags for wrapping and packaging"
+16,"printers' type, printing blocks."
+17,"Unprocessed and semi-processed rubber, gutta-percha, gum, asbestos, mica and substitutes for all these materials"
+17,plastics and resins in extruded form for use in manufacture
+17,"packing, stopping and insulating materials"
+17,"flexible pipes, tubes and hoses, not of metal."
+18,Leather and imitations of leather
+18,animal skins and hides
+18,luggage and carrying bags
+18,umbrellas and parasols
+18,walking sticks
+18,"whips, harness and saddlery"
+18,"collars, leashes and clothing for animals."
+19,"Materials, not of metal, for building and construction"
+19,non-metallic rigid pipes for building
+19,"asphalt, pitch, tar and bitumen"
+19,"transportable buildings, not of metal"
+19,"monuments, not of metal."
+20,"Furniture, mirrors, picture frames"
+20,"containers, not of metal, for storage or transport"
+20,"unworked or semi-worked bone, horn, whalebone or mother-of-pearl, shells"
+20,meerschaum
+20,yellow amber.
+21,Household or kitchen utensils and containers
+21,"cookware and tableware, except forks, knives and spoons"
+21,combs and sponges
+21,"brushes, except paintbrushes"
+21,brush-making materials
+21,articles for cleaning purposes
+21,"unworked or semi-worked glass, except building glass"
+21,"glassware, porcelain and earthenware."
+22,Ropes and string
+22,nets
+22,tents and tarpaulins
+22,awnings of textile or synthetic materials
+22,sails
+22,sacks for the transport and storage of materials in bulk
+22,"padding, cushioning and stuffing materials, except of paper, cardboard, rubber or plastics"
+22,raw fibrous textile materials and substitutes therefor.
+23,Yarns and threads for textile use.
+24,Textiles and substitutes for textiles
+24,household linen
+24,curtains of textile or plastic.
+25,"Clothing, footwear, headwear."
+26,"Lace, braid and embroidery, and haberdashery ribbons and bows"
+26,"buttons, hooks and eyes, pins and needles"
+26,artificial flowers
+26,hair decorations
+26,false hair.
+27,"Carpets, rugs, mats and matting"
+27,linoleum and other materials for covering existing floors
+27,"wall hangings, not of textile."
+28,"Games, toys and playthings"
+28,video game apparatus
+28,gymnastic and sporting articles
+28,decorations for Christmas trees.
+29,"Meat, fish, poultry and game"
+29,meat extracts
+29,"preserved, frozen, dried and cooked fruits and vegetables"
+29,"jellies, jams, compotes"
+29,eggs
+29,"milk, cheese, butter, yogurt and other milk products"
+29,oils and fats for food.
+30,"Coffee, tea, cocoa and substitutes therefor"
+30,"rice, pasta and noodles"
+30,tapioca and sago
+30,flour and preparations made from cereals
+30,"bread, pastries and confectionery"
+30,chocolate
+30,"ice cream, sorbets and other edible ices"
+30,"sugar, honey, treacle"
+30,"yeast, baking-powder"
+30,"salt, seasonings, spices, preserved herbs"
+30,"vinegar, sauces and other condiments"
+30,ice (frozen water).
+31,"Raw and unprocessed agricultural, aquacultural, horticultural and forestry products"
+31,raw and unprocessed grains and seeds
+31,"fresh fruits and vegetables, fresh herbs"
+31,natural plants and flowers
+31,"bulbs, seedlings and seeds for planting"
+31,live animals
+31,foodstuffs and beverages for animals
+31,malt.
+32,Beers
+32,non-alcoholic beverages
+32,mineral and aerated waters
+32,fruit beverages and fruit juices
+32,syrups and other preparations for making non-alcoholic beverages.
+33,"Alcoholic beverages, except beers"
+33,alcoholic preparations for making beverages.
+34,Tobacco and tobacco substitutes
+34,cigarettes and cigars
+34,electronic cigarettes and oral vaporizers for smokers
+34,smokers' articles
+34,matches.
+35,Advertising
+35,"business management, organization and administration"
+35,office functions.
+36,"Financial, monetary and banking services"
+36,insurance services
+36,real estate services.
+37,Construction services
+37,installation and repair services
+37,"mining extraction, oil and gas drilling."
+38,Telecommunications services.
+39,Transport
+39,packaging and storage of goods
+39,travel arrangement.
+40,Treatment of materials
+40,recycling of waste and trash
+40,air purification and treatment of water
+40,printing services
+40,food and drink preservation.
+41,Education
+41,providing of training
+41,entertainment
+41,sporting and cultural activities.
+42,Scientific and technological services and research and design relating thereto
+42,"industrial analysis, industrial research and industrial design services"
+42,quality control and authentication services
+42,design and development of computer hardware and software.
+43,Services for providing food and drink
+43,temporary accommodation.
+44,Medical services
+44,veterinary services
+44,hygienic and beauty care for human beings or animals
+44,"agriculture, aquaculture, horticulture and forestry services."
+45,Legal services
+45,security services for the physical protection of tangible property and individuals
+45,personal and social services rendered by others to meet the needs of individuals.
